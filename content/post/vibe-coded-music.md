@@ -3,7 +3,7 @@ title: "Vibe-Coded Music"
 description: "A small fiction narrative on how to innovatively write music in the contemporary world with AI assistance."
 date: 2026-11-06
 tags:
- - fiction
+ - satire
  - music
  - ai
 ---
